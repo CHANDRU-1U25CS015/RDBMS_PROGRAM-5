@@ -1,5 +1,3 @@
-CREATE database pro5;
-use pro5;
 DROP DATABASE IF EXISTS CollegeDB;
 CREATE DATABASE CollegeDB;
 USE CollegeDB;
@@ -9,4 +7,6 @@ CREATE TABLE Student (
     StudentName VARCHAR(20) NOT NULL,
     Gender VARCHAR(10),
     DepartmentID INT
+SELECT*FROM student;
+DESC student;
 );
