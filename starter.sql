@@ -7,6 +7,8 @@ CREATE TABLE Student (
     StudentName VARCHAR(20) NOT NULL,
     Gender VARCHAR(10),
     DepartmentID INT
-SELECT*FROM student;
-DESC student;
 );
+desc Student;
+
+insert Student values("1001","Arun","Male","101"),("1002","Divya","Female","102"),("1003","Karthik","Male","101");
+select * from Student;
